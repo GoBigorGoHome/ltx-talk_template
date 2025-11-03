@@ -230,6 +230,6 @@
             "env": {}
         }
     ],
-    "latex-workshop.latex.recipe.default": "latexmk (lualatex-dev)",
+    "latex-workshop.latex.recipe.default": "latexmk (lualatex)",
     "latex-workshop.latex.outDir": "out"
 }
